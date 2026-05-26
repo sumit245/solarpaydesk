@@ -1,6 +1,3 @@
-import './bootstrap';
-import '@fortawesome/fontawesome-free/css/all.min.css';
-
 document.querySelectorAll('form[data-confirm]').forEach((form) => {
     form.addEventListener('submit', (event) => {
         const message = form.getAttribute('data-confirm') || 'Continue?';
